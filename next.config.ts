@@ -16,7 +16,7 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/:path*",
-        has: [{ type: "header", key: "x-forwarded-proto", value: "http" }],
+        has: [{ type: "host", value: "www.easternscrapbuyers.com" }],
         destination: "https://easternscrapbuyers.com/:path*",
         permanent: true,
       },
