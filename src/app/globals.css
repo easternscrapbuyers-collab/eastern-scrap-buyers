@@ -1,26 +1,162 @@
 @import "tailwindcss";
 
+/* 
+   GLOBAL SETTINGS
+ */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f7f5;
+  color: #17212b;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 110px;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* 
+   FOCUS & SELECTION
+ */
+
+:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 3px;
+}
+
+::selection {
+  background: #f59e0b;
+  color: #111c26;
+}
+
+/*
+   HERO BACKGROUND IMAGE SLIDER
+*/
+
+.hero-bg-image {
+  position: absolute;
+  inset: 0;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transform: scale(1);
+  transition:
+    opacity 1.5s ease-in-out,
+    transform 7s ease-in-out;
+  will-change: opacity, transform;
+}
+
+.hero-bg-image.is-active {
+  opacity: 1;
+  transform: scale(1.09);
+}
+
+/*
+   HERO TEXT ANIMATIONS
+*/
+
+.hero-fade-up {
+  animation: heroFadeUp 0.9s ease-out both;
+}
+
+.hero-fade-up-delay-1 {
+  animation: heroFadeUp 0.9s ease-out 0.15s both;
+}
+
+.hero-fade-up-delay-2 {
+  animation: heroFadeUp 0.9s ease-out 0.3s both;
+}
+
+.hero-fade-up-delay-3 {
+  animation: heroFadeUp 0.9s ease-out 0.45s both;
+}
+
+.hero-fade-up-delay-4 {
+  animation: heroFadeUp 0.9s ease-out 0.6s both;
+}
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/*
+   MOBILE RESPONSIVE
+*/
+
+@media (max-width: 767px) {
+  html {
+    scroll-padding-top: 105px;
+  }
+
+  .hero-bg-image {
+    background-position: center;
+  }
+}
+
+/*
+   ACCESSIBILITY
+*/
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .hero-bg-image {
+    transform: none !important;
+  }
+
+  .hero-bg-image.is-active {
+    opacity: 1;
+  }
 }
