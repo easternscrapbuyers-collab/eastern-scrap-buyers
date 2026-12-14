@@ -2,11 +2,20 @@ import type { Metadata } from "next";
 import { BUSINESS } from "../components/site-data";
 
 export const metadata: Metadata = {
-  title: "Terms & Conditions | Eastern Scrapbuyers",
+  title: "Terms & Conditions",
   description:
     "Read the Terms and Conditions for using Eastern Scrapbuyers' website, requesting scrap quotations and arranging scrap collection.",
   alternates: {
     canonical: "/terms-and-conditions",
+  },
+  openGraph: {
+    type: "website",
+    url: "/terms-and-conditions",
+    siteName: "Eastern Scrapbuyers",
+    title: "Terms & Conditions | Eastern Scrapbuyers",
+    description:
+      "Read the Terms and Conditions for using Eastern Scrapbuyers' website, requesting scrap quotations and arranging scrap collection.",
+    locale: "en_US",
   },
 };
 

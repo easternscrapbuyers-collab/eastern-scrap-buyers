@@ -3,11 +3,20 @@ import { BUSINESS } from "../components/site-data";
 
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Eastern Scrapbuyers",
+  title: "Privacy Policy",
   description:
     "Read the Privacy Policy of Eastern Scrapbuyers to understand how we collect, use and protect information submitted through our website and contact channels.",
   alternates: {
     canonical: "/privacy-policy",
+  },
+  openGraph: {
+    type: "website",
+    url: "/privacy-policy",
+    siteName: "Eastern Scrapbuyers",
+    title: "Privacy Policy | Eastern Scrapbuyers",
+    description:
+      "Read the Privacy Policy of Eastern Scrapbuyers to understand how we collect, use and protect information submitted through our website and contact channels.",
+    locale: "en_US",
   },
 };
 
