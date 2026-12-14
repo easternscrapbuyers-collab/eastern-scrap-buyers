@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { BUSINESS, navigation } from "./site-data";
 
 
@@ -33,14 +34,14 @@ export default function Header() {
           aria-label="Main navigation"
           className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-4"
         >
-          <a
+          <Link
             href="/"
             aria-label="Eastern Scrapbuyers home"
             className="shrink-0 text-lg font-black tracking-tight sm:text-xl"
           >
             <span className="text-amber-600">EASTERN</span>
             <span className="text-slate-900"> SCRAPBUYERS</span>
-          </a>
+          </Link>
 
           <div className="hidden items-center gap-4 text-sm font-semibold xl:flex">
             {navigation.map(({ label, href }) => (
