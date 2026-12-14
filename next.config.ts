@@ -1,7 +1,6 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
@@ -16,8 +15,8 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/:path*",
-        has: [{ type: "host", value: "www.easternscrapbuyers.com" }],
-        destination: "https://easternscrapbuyers.com/:path*",
+        has: [{ type: "host", value: "easternscrapbuyers.com" }],
+        destination: "https://www.easternscrapbuyers.com/:path*",
         permanent: true,
       },
     ];
