@@ -7,18 +7,18 @@ import Footer from "./components/Footer";
 import MobileContactBar from "./components/MobileContactBar";
 
 const siteUrl = "https://www.easternscrapbuyers.com";
+const TITLE = "Eastern Scrapbuyers | Scrap Buyer in Dammam, Saudi Arabia";
+const DESCRIPTION = "Eastern Scrapbuyers buys bulk copper, aluminum, iron, steel, brass, cables, batteries, machinery and industrial scrap in Dammam, Al Khobar, Dhahran, Jubail, Qatif and Al Ahsa, Saudi Arabia.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
 
   title: {
-    default:
-      "Eastern Scrapbuyers | Best Scrap Buyer in Dammam, Saudi Arabia",
+    default: TITLE,
     template: "%s | Eastern Scrapbuyers",
   },
 
-  description:
-    "Eastern Scrapbuyers buys bulk iron, steel, copper, aluminum, brass, cables, batteries, machinery and industrial scrap in Dammam, Al Khobar, Dhahran, Jubail, Qatif and Al Ahsa, Saudi Arabia.",
+  description: DESCRIPTION,
 
   applicationName: "Eastern Scrapbuyers",
 
@@ -30,18 +30,15 @@ export const metadata: Metadata = {
     type: "website",
     url: siteUrl,
     siteName: "Eastern Scrapbuyers",
-    title:
-      "Eastern Scrapbuyers | Industrial & Commercial Scrap Buyer in Dammam",
-    description:
-      "Bulk metal scrap buying and collection enquiries in Dammam and Saudi Arabia's Eastern Province.",
+    title: TITLE,
+    description: DESCRIPTION,
     locale: "en_US",
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Eastern Scrapbuyers | Scrap Buyer in Dammam",
-    description:
-      "Bulk industrial and commercial metal scrap buyer in Dammam, Saudi Arabia.",
+    title: TITLE,
+    description: DESCRIPTION,
   },
 
   robots: {

@@ -7,6 +7,7 @@ import {
 
 import CurrentYear from "./CurrentYear";
 import { BUSINESS } from "./site-data";
+import Link from "next/link";
 
 const policies = [
   { title: "Privacy Policy", href: "/privacy-policy" },
@@ -45,14 +46,10 @@ export default function Footer() {
 
           {/* Company */}
           <div className="sm:col-span-2">
-            <a href="#home" className="inline-block">
-              <span className="text-2xl font-black text-amber-500">
-                EASTERN
-              </span>
-              <span className="ml-1 text-2xl font-black text-white">
-                SCRAPBUYERS
-              </span>
-            </a>
+            <Link href="/" className="inline-block">
+              <span className="text-2xl font-black text-amber-500">EASTERN</span>
+              <span className="ml-1 text-2xl font-black text-white">SCRAPBUYERS</span>
+            </Link>
 
             <p className="mt-5 max-w-md text-sm leading-7">
               Eastern Scrapbuyers is an industrial and commercial
@@ -134,12 +131,9 @@ export default function Footer() {
             <ul className="mt-5 space-y-3 text-sm">
               {policies.map((policy) => (
                 <li key={policy.title}>
-                  <a
-                    href={policy.href}
-                    className="transition hover:text-amber-400"
-                  >
+                  <Link href={policy.href} className="transition hover:text-amber-400">
                     {policy.title}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>
