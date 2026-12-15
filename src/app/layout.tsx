@@ -1,14 +1,19 @@
-import type { Metadata } from "next";
+ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import "./globals.css";
 
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import MobileContactBar from "./components/MobileContactBar";
+import SmoothScroll from "./components/SmoothScroll";
 
 const siteUrl = "https://www.easternscrapbuyers.com";
-const TITLE = "Eastern Scrapbuyers | Scrap Buyer in Dammam, Saudi Arabia";
-const DESCRIPTION = "Eastern Scrapbuyers buys bulk copper, aluminum, iron, steel, brass, cables, batteries, machinery and industrial scrap in Dammam, Al Khobar, Dhahran, Jubail, Qatif and Al Ahsa, Saudi Arabia.";
+
+const TITLE =
+  "Eastern Scrapbuyers | Scrap Buyer in Dammam, Saudi Arabia";
+
+const DESCRIPTION =
+  "Eastern Scrapbuyers buys bulk copper, aluminum, iron, steel, brass, cables, batteries, machinery and industrial scrap in Dammam, Al Khobar, Dhahran, Jubail, Qatif and Al Ahsa, Saudi Arabia.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -19,7 +24,11 @@ export const metadata: Metadata = {
   },
 
   description: DESCRIPTION,
-
+  icons: {
+      icon: "/logo-icon.svg",
+      shortcut: "/logo-icon.svg",
+      apple: "/logo-icon.svg",
+    },
   applicationName: "Eastern Scrapbuyers",
 
   alternates: {
@@ -55,8 +64,7 @@ const businessJsonLd = {
   email: "easternscrapbuyers@gmail.com",
 
   telephone: [
-    "+966578470795",
-    "+966541818766",
+    "+966579036179",
   ],
 
   address: {
@@ -102,11 +110,16 @@ export default function RootLayout({
 }: Readonly<{
   children: ReactNode;
 }>) {
-  const jsonLd = JSON.stringify(businessJsonLd).replace(/</g, "\\u003c");
+  const jsonLd = JSON.stringify(businessJsonLd).replace(
+    /</g,
+    "\\u003c"
+  );
 
   return (
     <html lang="en">
       <body>
+        <SmoothScroll />
+
         <Header />
 
         {children}

@@ -251,10 +251,10 @@ export default function TermsAndConditions() {
               <p>
                 Phone:{" "}
                 <a
-                  href={`tel:${BUSINESS.phone2}`}
+                  href={`tel:${BUSINESS.phone}`}
                   className="font-semibold text-amber-400 hover:text-amber-300"
                 >
-                  {BUSINESS.phone2}
+                  {BUSINESS.phone}
                 </a>
               </p>
               <p>Address: {BUSINESS.address}</p>

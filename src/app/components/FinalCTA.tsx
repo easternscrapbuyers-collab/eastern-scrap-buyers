@@ -63,7 +63,7 @@ export default function FinalCTA() {
 
           {/* Call */}
           <a
-            href={`tel:${BUSINESS.phone2}`}
+            href={`tel:${BUSINESS.phone}`}
             className="inline-flex items-center justify-center gap-2 rounded-lg border border-amber-400/60 bg-transparent px-8 py-4 font-black text-amber-400 transition duration-300 hover:-translate-y-1 hover:bg-amber-500 hover:text-[#101820] active:translate-y-0"
           >
             CALL NOW

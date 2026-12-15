@@ -1,14 +1,14 @@
-@import "tailwindcss";
 
-/* 
-   GLOBAL SETTINGS
- */
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* ========================================
+   PREMIUM DARK THEME
+======================================== */
 
 :root {
-  color-scheme: light;
+  color-scheme: dark;
   font-family: Arial, Helvetica, sans-serif;
-  background: #f7f7f5;
-  color: #17212b;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -21,12 +21,14 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 110px;
+  scroll-padding-top: 100px;
 }
 
 body {
   margin: 0;
   min-height: 100vh;
+  background: #0b1420;
+  color: #fff;
 }
 
 a {
@@ -41,81 +43,69 @@ textarea {
   font: inherit;
 }
 
-button,
-a {
-  -webkit-tap-highlight-color: transparent;
-}
-
 img {
   max-width: 100%;
   height: auto;
 }
 
-/* 
-   FOCUS & SELECTION
- */
+::selection {
+  background: #f5a623;
+  color: #0b1420;
+}
 
 :focus-visible {
-  outline: 3px solid #f59e0b;
-  outline-offset: 3px;
+  outline: 3px solid #f5a623;
+  outline-offset: 4px;
 }
 
-::selection {
-  background: #f59e0b;
-  color: #111c26;
-}
-
-/*
-   HERO BACKGROUND IMAGE SLIDER
-*/
+/* ========================================
+   HERO BACKGROUND SLIDER
+======================================== */
 
 .hero-bg-image {
   position: absolute;
   inset: 0;
-  background-repeat: no-repeat;
-  background-size: cover;
   background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
   opacity: 0;
   transform: scale(1);
-  transition:
-    opacity 1.5s ease-in-out,
-    transform 7s ease-in-out;
-  will-change: opacity, transform;
+  transition: opacity 1.5s ease, transform 7s ease;
 }
 
 .hero-bg-image.is-active {
   opacity: 1;
-  transform: scale(1.09);
+  transform: scale(1.07);
 }
 
-/*
-   HERO TEXT ANIMATIONS
-*/
+/* ========================================
+   HERO TEXT ANIMATION
+======================================== */
 
 .hero-fade-up {
-  animation: heroFadeUp 0.9s ease-out both;
+  animation: heroFadeUp 0.8s ease-out both;
 }
 
 .hero-fade-up-delay-1 {
-  animation: heroFadeUp 0.9s ease-out 0.15s both;
+  animation: heroFadeUp 0.8s 0.15s ease-out both;
 }
 
 .hero-fade-up-delay-2 {
-  animation: heroFadeUp 0.9s ease-out 0.3s both;
+  animation: heroFadeUp 0.8s 0.3s ease-out both;
 }
 
 .hero-fade-up-delay-3 {
-  animation: heroFadeUp 0.9s ease-out 0.45s both;
+  animation: heroFadeUp 0.8s 0.45s ease-out both;
 }
 
 .hero-fade-up-delay-4 {
-  animation: heroFadeUp 0.9s ease-out 0.6s both;
+  animation: heroFadeUp 0.8s 0.6s ease-out both;
 }
 
 @keyframes heroFadeUp {
   from {
     opacity: 0;
-    transform: translateY(30px);
+    transform: translateY(25px);
   }
 
   to {
@@ -124,23 +114,128 @@ img {
   }
 }
 
-/*
-   MOBILE RESPONSIVE
-*/
+/* ========================================
+   PREMIUM BUTTON BORDER RIPPLE
+======================================== */
+
+.animated-border {
+  position: relative;
+  isolation: isolate;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  overflow: visible;
+  border: 1px solid var(--border-color, #f5a623);
+  border-radius: 12px;
+  padding: 15px 26px;
+  font-weight: 800;
+  text-align: center;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.animated-border > span {
+  position: relative;
+  z-index: 2;
+}
+
+/* OUTER RIPPLE EFFECT */
+
+.animated-border::before,
+.animated-border::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  z-index: -1;
+  border: 1px solid var(--border-color, #f5a623);
+  border-radius: inherit;
+  pointer-events: none;
+  animation: buttonRipple 2.8s ease-out infinite;
+}
+
+.animated-border::after {
+  animation-delay: 1.4s;
+}
+
+@keyframes buttonRipple {
+  0% {
+    transform: scale(1);
+    opacity: 0.65;
+  }
+
+  100% {
+    transform: scale(1.10, 1.20);
+    opacity: 0;
+  }
+}
+
+/* ========================================
+   WHATSAPP BUTTON
+======================================== */
+
+.whatsapp-border {
+  --border-color: #22c55e;
+  background: linear-gradient(135deg, #16a34a, #15803d);
+  color: #fff;
+  box-shadow: 0 8px 30px #16a34a25;
+}
+
+.whatsapp-border:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 35px #16a34a55;
+}
+
+/* ========================================
+   CALL NOW BUTTON
+======================================== */
+
+.call-border {
+  --border-color: #f5a623;
+  background: linear-gradient(135deg, #d98b13, #f5a623);
+  color: #101820;
+  box-shadow: 0 8px 30px #f5a62320;
+}
+
+.call-border:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 35px #f5a62350;
+}
+
+/* ========================================
+   PREMIUM GLASS EFFECT
+======================================== */
+
+.glass-panel {
+  border: 1px solid rgb(255 255 255 / 10%);
+  background: rgb(16 30 45 / 75%);
+  backdrop-filter: blur(18px);
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
 
 @media (max-width: 767px) {
   html {
-    scroll-padding-top: 105px;
+    scroll-padding-top: 90px;
   }
 
   .hero-bg-image {
     background-position: center;
   }
+
+  .animated-border {
+    min-height: 50px;
+    padding: 14px 16px;
+  }
 }
 
-/*
+/* ========================================
    ACCESSIBILITY
-*/
+======================================== */
 
 @media (prefers-reduced-motion: reduce) {
   *,
@@ -152,11 +247,13 @@ img {
     transition-duration: 0.01ms !important;
   }
 
-  .hero-bg-image {
+  .hero-bg-image,
+  .hero-bg-image.is-active {
     transform: none !important;
   }
 
-  .hero-bg-image.is-active {
-    opacity: 1;
+  .animated-border::before,
+  .animated-border::after {
+    animation: none !important;
   }
 }
