@@ -1,8 +1,7 @@
 export const BUSINESS = {
   name: "Eastern Scrapbuyers",
-  phone1: "+966578470795",
-  phone2: "+966541818766",
-  whatsapp: "966541818766",
+  phone: "+966579036179",
+  whatsapp: "966579036179",
   email: "easternscrapbuyers@gmail.com",
   address: "C3P3+P9G, Al Athir, Dammam 32248, Saudi Arabia",
   mapsUrl: "https://maps.app.goo.gl/isFaHLae4xyd6JDLA",
@@ -11,7 +10,7 @@ export const BUSINESS = {
 };
 
 export const navigation = [
-  { label: "Home", href: "#home" },
+  { label: "Home", href: "/" },
   { label: "Iron & Steel", href: "#services" },
   { label: "Copper & Cables", href: "#services" },
   { label: "Aluminum", href: "#services" },

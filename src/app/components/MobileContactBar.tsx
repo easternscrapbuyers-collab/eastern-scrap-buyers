@@ -26,7 +26,7 @@ export default function MobileContactBar() {
 
       {/* Phone */}
       <a
-        href={`tel:${BUSINESS.phone2}`}
+        href={`tel:${BUSINESS.phone}`}
         aria-label="Call Now"
         title="Call Now"
         className="flex h-14 w-14 items-center justify-center rounded-full bg-amber-500 text-white shadow-xl transition-all duration-300 hover:scale-110 hover:bg-amber-600"

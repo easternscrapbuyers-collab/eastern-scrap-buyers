@@ -22,7 +22,7 @@ export default function HomePage() {
 
       <main
         id="main-content"
-        className="min-h-screen bg-[#f7f7f5] text-[#17212b]"
+        className="min-h-screen overflow-hidden bg-[#0b1420] text-white"
       >
         <Hero />
         <ServiceAreas />

@@ -78,17 +78,10 @@ export default function Footer() {
 
             <div className="mt-5 space-y-3 text-sm">
               <a
-                href={`tel:${BUSINESS.phone1}`}
+                href={`tel:${BUSINESS.phone}`}
                 className="block transition hover:text-amber-400"
               >
-                {BUSINESS.phone1}
-              </a>
-
-              <a
-                href={`tel:${BUSINESS.phone2}`}
-                className="block transition hover:text-amber-400"
-              >
-                {BUSINESS.phone2}
+                {BUSINESS.phone}
               </a>
 
               <a
