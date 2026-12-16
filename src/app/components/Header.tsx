@@ -78,14 +78,14 @@ export default function Header() {
           {/* DESKTOP NAV */}
           <div className="hidden items-center gap-5 xl:flex">
             {navigation.map(({ label, href }) => (
-              <a
+              <Link
                 key={`${label}-${href}`}
                 href={href}
                 className="group relative whitespace-nowrap py-2 text-[12px] font-bold text-slate-300 transition hover:text-amber-300"
               >
                 {label}
                 <span className="absolute bottom-0 left-0 h-0.5 w-0 bg-amber-400 transition-all duration-300 group-hover:w-full" />
-              </a>
+              </Link>
             ))}
           </div>
 
@@ -128,7 +128,7 @@ export default function Header() {
         >
           <nav className="mx-auto flex max-w-7xl flex-col px-5 py-3">
             {navigation.map(({ label, href }) => (
-              <a
+              <Link
                 key={`mobile-${label}-${href}`}
                 href={href}
                 onClick={() => setMenuOpen(false)}
@@ -136,7 +136,7 @@ export default function Header() {
               >
                 {label}
                 <span className="float-right text-amber-400">↗</span>
-              </a>
+              </Link>
             ))}
           </nav>
         </div>

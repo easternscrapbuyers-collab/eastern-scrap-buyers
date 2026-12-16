@@ -1,3 +1,4 @@
+
 import {
   FaFacebookF,
   FaInstagram,
@@ -22,7 +23,7 @@ const socials = [
   },
   {
     name: "Instagram",
-    href: "https://www.instagram.com/",
+    href: "https://www.instagram.com/fdlmshtrykhrdfy/",
     icon: FaInstagram,
   },
   {
@@ -32,23 +33,27 @@ const socials = [
   },
   {
     name: "YouTube",
-    href: "https://www.youtube.com/",
+    href: "https://www.youtube.com/@EasternScrapbuyersDammam",
     icon: FaYoutube,
   },
 ];
 
 export default function Footer() {
   return (
-    <footer className="bg-[#080f16] px-5 py-14 text-slate-400">
-      <div className="mx-auto max-w-7xl">
+    <footer className="footer footer-horizontal bg-[#080f16] px-5 py-12 text-slate-400">
+      <div className="mx-auto w-full max-w-7xl">
 
-        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-10 border-b border-white/10 pb-10 sm:grid-cols-2 lg:grid-cols-4">
 
           {/* Company */}
           <div className="sm:col-span-2">
             <Link href="/" className="inline-block">
-              <span className="text-2xl font-black text-amber-500">EASTERN</span>
-              <span className="ml-1 text-2xl font-black text-white">SCRAPBUYERS</span>
+              <span className="text-2xl font-black tracking-tight text-amber-500">
+                EASTERN
+              </span>
+              <span className="ml-1 text-2xl font-black tracking-tight text-white">
+                SCRAPBUYERS
+              </span>
             </Link>
 
             <p className="mt-5 max-w-md text-sm leading-7">
@@ -70,16 +75,16 @@ export default function Footer() {
             </p>
           </div>
 
-          {/* Contact Information */}
+          {/* Contact */}
           <div>
-            <h3 className="text-lg font-bold text-white">
+            <h3 className="text-base font-bold text-white">
               Contact Information
             </h3>
 
-            <div className="mt-5 space-y-3 text-sm">
+            <div className="mt-5 flex flex-col gap-4 text-sm">
               <a
                 href={`tel:${BUSINESS.phone}`}
-                className="block transition hover:text-amber-400"
+                className="link link-hover hover:text-amber-400"
               >
                 {BUSINESS.phone}
               </a>
@@ -88,50 +93,44 @@ export default function Footer() {
                 href={`https://wa.me/${BUSINESS.whatsapp}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="block transition hover:text-amber-400"
+                className="link link-hover hover:text-amber-400"
               >
                 WhatsApp Us ↗
               </a>
 
               <a
                 href={`mailto:${BUSINESS.email}`}
-                className="block break-all transition hover:text-amber-400"
+                className="link link-hover break-all hover:text-amber-400"
               >
                 {BUSINESS.email}
               </a>
 
-              <p className="leading-7">
+              <p className="max-w-xs leading-7">
                 {BUSINESS.address}
               </p>
-
-              <a
-                href={BUSINESS.mapsUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-block font-bold text-amber-400 transition hover:text-amber-300"
-              >
-                View on Google Maps ↗
-              </a>
             </div>
           </div>
 
-          {/* Policies and Social */}
+          {/* Policies & Social */}
           <div>
-            <h3 className="text-lg font-bold text-white">
-              Policy
+            <h3 className="text-base font-bold text-white">
+              Quick Links
             </h3>
 
-            <ul className="mt-5 space-y-3 text-sm">
+            <ul className="mt-5 flex flex-col gap-3 text-sm">
               {policies.map((policy) => (
                 <li key={policy.title}>
-                  <Link href={policy.href} className="transition hover:text-amber-400">
+                  <Link
+                    href={policy.href}
+                    className="link link-hover hover:text-amber-400"
+                  >
                     {policy.title}
                   </Link>
                 </li>
               ))}
             </ul>
 
-            <h3 className="mt-8 text-lg font-bold text-white">
+            <h3 className="mt-8 text-base font-bold text-white">
               Follow Us
             </h3>
 
@@ -147,9 +146,9 @@ export default function Footer() {
                     rel="noopener noreferrer"
                     aria-label={social.name}
                     title={social.name}
-                    className="flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-white transition duration-300 hover:-translate-y-1 hover:border-amber-500 hover:bg-amber-500 hover:text-[#101820]"
+                    className="btn btn-square btn-sm border border-white/10 bg-white/5 text-white shadow-none transition duration-300 hover:-translate-y-1 hover:border-amber-500 hover:bg-amber-500 hover:text-[#101820]"
                   >
-                    <Icon className="h-5 w-5" />
+                    <Icon className="h-4 w-4" />
                   </a>
                 );
               })}
@@ -159,19 +158,14 @@ export default function Footer() {
         </div>
 
         {/* Copyright */}
-        <div className="mt-12 flex flex-col justify-between gap-4 border-t border-white/10 pt-6 text-xs sm:flex-row sm:items-center">
+        <div className="flex flex-col justify-between gap-3 pt-6 text-xs text-slate-500 sm:flex-row sm:items-center">
           <p>
             © <CurrentYear /> Eastern Scrapbuyers. All Rights Reserved.
           </p>
 
-          <a
-            href={BUSINESS.mapsUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="transition hover:text-amber-400"
-          >
-            Dammam, Saudi Arabia · Get Directions ↗
-          </a>
+          <p>
+            Industrial & Commercial Scrap Buyer · Dammam, Saudi Arabia
+          </p>
         </div>
 
       </div>

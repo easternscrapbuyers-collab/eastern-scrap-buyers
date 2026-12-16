@@ -10,7 +10,7 @@ import SmoothScroll from "./components/SmoothScroll";
 const siteUrl = "https://www.easternscrapbuyers.com";
 
 const TITLE =
-  "Eastern Scrapbuyers | Scrap Buyer in Dammam, Saudi Arabia";
+  "Eastern Scrapbuyers | Best Scrap Buyer in Dammam, Saudi Arabia";
 
 const DESCRIPTION =
   "Eastern Scrapbuyers buys bulk copper, aluminum, iron, steel, brass, cables, batteries, machinery and industrial scrap in Dammam, Al Khobar, Dhahran, Jubail, Qatif and Al Ahsa, Saudi Arabia.";
@@ -67,13 +67,13 @@ const businessJsonLd = {
     "+966579036179",
   ],
 
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "C3P3+P9G, Al Athir",
-    addressLocality: "Dammam",
-    postalCode: "32248",
-    addressCountry: "SA",
-  },
+address: {
+  "@type": "PostalAddress",
+  streetAddress: "Industrial Area",
+  addressLocality: "Dammam",
+  addressRegion: "Eastern Province",
+  addressCountry: "SA",
+},
 
   areaServed: [
     "Dammam",

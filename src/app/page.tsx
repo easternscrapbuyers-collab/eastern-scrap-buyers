@@ -3,7 +3,6 @@ import Benefits from "./components/Benefits";
 import BulkBanner from "./components/BulkBanner";
 import ContactSection from "./components/ContactSection";
 import FAQ from "./components/FAQ";
-import FinalCTA from "./components/FinalCTA";
 import Hero from "./components/Hero";
 import Process from "./components/Process";
 import ServiceAreas from "./components/ServiceAreas";
@@ -31,9 +30,8 @@ export default function HomePage() {
         <BulkBanner />
         <Process />
         <About />
-        <WorkingHours />
         <ContactSection />
-        <FinalCTA />
+        <WorkingHours />
         <FAQ />
       </main>
     </>
