@@ -3,7 +3,7 @@
 @plugin "daisyui";
 
 /* ========================================
-   PREMIUM DARK THEME
+   GLOBAL
 ======================================== */
 
 :root {
@@ -59,7 +59,7 @@ img {
 }
 
 /* ========================================
-   HERO BACKGROUND SLIDER
+   HERO
 ======================================== */
 
 .hero-bg-image {
@@ -77,10 +77,6 @@ img {
   opacity: 1;
   transform: scale(1.07);
 }
-
-/* ========================================
-   HERO TEXT ANIMATION
-======================================== */
 
 .hero-fade-up {
   animation: heroFadeUp 0.8s ease-out both;
@@ -107,7 +103,6 @@ img {
     opacity: 0;
     transform: translateY(25px);
   }
-
   to {
     opacity: 1;
     transform: translateY(0);
@@ -115,10 +110,11 @@ img {
 }
 
 /* ========================================
-   PREMIUM BUTTON BORDER RIPPLE
+   BUTTONS
 ======================================== */
 
 .animated-border {
+  --border-color: #f5a623;
   position: relative;
   isolation: isolate;
   z-index: 1;
@@ -126,15 +122,14 @@ img {
   align-items: center;
   justify-content: center;
   gap: 10px;
-  overflow: visible;
-  border: 1px solid var(--border-color, #f5a623);
+  border: 1px solid var(--border-color);
   border-radius: 12px;
-  padding: 15px 26px;
-  font-weight: 800;
+  padding: 16px 28px;
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 0.3px;
   text-align: center;
-  transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .animated-border > span {
@@ -142,70 +137,171 @@ img {
   z-index: 2;
 }
 
-/* OUTER RIPPLE EFFECT */
-
 .animated-border::before,
 .animated-border::after {
   content: "";
   position: absolute;
-  inset: -1px;
-  z-index: -1;
-  border: 1px solid var(--border-color, #f5a623);
+  inset: -4px;
+  z-index: 0;
+  border: 1.5px solid var(--border-color);
   border-radius: inherit;
   pointer-events: none;
-  animation: buttonRipple 2.8s ease-out infinite;
+  animation: buttonRipple 2.5s ease-out infinite;
 }
 
 .animated-border::after {
-  animation-delay: 1.4s;
+  animation-delay: 1.25s;
 }
 
 @keyframes buttonRipple {
-  0% {
+  from {
     transform: scale(1);
-    opacity: 0.65;
+    opacity: 0.85;
   }
-
-  100% {
-    transform: scale(1.10, 1.20);
+  to {
+    transform: scale(1.13, 1.25);
     opacity: 0;
   }
 }
 
-/* ========================================
-   WHATSAPP BUTTON
-======================================== */
-
 .whatsapp-border {
-  --border-color: #22c55e;
+  --border-color: #22e875;
   background: linear-gradient(135deg, #16a34a, #15803d);
   color: #fff;
-  box-shadow: 0 8px 30px #16a34a25;
+  border-color: #4ade80;
+  box-shadow: 0 0 12px #22c55e55, 0 0 25px #22c55e35;
+  animation: whatsappAttention 2.5s ease-in-out infinite;
 }
 
 .whatsapp-border:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 10px 35px #16a34a55;
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 0 18px #22c55e90, 0 0 40px #22c55e60;
 }
 
-/* ========================================
-   CALL NOW BUTTON
-======================================== */
+@keyframes whatsappAttention {
+  0%, 100% { filter: drop-shadow(0 0 2px #22c55e30); }
+  50% { filter: drop-shadow(0 0 9px #22c55e90); }
+}
 
 .call-border {
-  --border-color: #f5a623;
+  --border-color: #ffc34d;
   background: linear-gradient(135deg, #d98b13, #f5a623);
   color: #101820;
-  box-shadow: 0 8px 30px #f5a62320;
+  border-color: #ffd477;
+  box-shadow: 0 0 12px #f5a62355, 0 0 25px #f5a62335;
+  animation: callAttention 2.5s ease-in-out infinite;
 }
 
 .call-border:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 10px 35px #f5a62350;
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 0 18px #f5a62390, 0 0 40px #f5a62360;
+}
+
+@keyframes callAttention {
+  0%, 100% { filter: drop-shadow(0 0 2px #f5a62330); }
+  50% { filter: drop-shadow(0 0 9px #f5a62390); }
 }
 
 /* ========================================
-   PREMIUM GLASS EFFECT
+   REUSABLE ANIMATED GOLD CARD
+   Process / Services / Benefits
+======================================== */
+
+.process-card,
+.service-card,
+.benefit-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 1px;
+  background: #263541;
+  transition: transform 350ms ease, box-shadow 350ms ease;
+}
+
+.process-card {
+  border-radius: 14px;
+}
+
+.service-card {
+  border-radius: 17px;
+}
+
+.benefit-card {
+  border-radius: 16px;
+}
+
+.process-card::before,
+.service-card::before,
+.benefit-card::before {
+  content: "";
+  position: absolute;
+  inset: -100%;
+  z-index: -1;
+  background: conic-gradient(
+    transparent 0deg,
+    transparent 265deg,
+    #b7791f 290deg,
+    #fbbf24 315deg,
+    #fff1a6 330deg,
+    transparent 360deg
+  );
+  animation: goldBorderSpin 6s linear infinite;
+}
+
+.process-card-inner,
+.service-card-inner,
+.benefit-card-inner {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  background: linear-gradient(
+    135deg,
+    #263541 0%,
+    #1b2833 48%,
+    #111d26 100%
+  );
+}
+
+.process-card-inner {
+  min-height: 245px;
+  padding: 1.25rem;
+  border-radius: 13px;
+}
+
+.service-card-inner {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.benefit-card-inner {
+  min-height: 190px;
+  padding: 1rem;
+  border-radius: 15px;
+}
+
+.process-card:hover,
+.service-card:hover,
+.benefit-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 35px #d977061f;
+}
+
+.process-card:hover::before,
+.service-card:hover::before,
+.benefit-card:hover::before {
+  animation-duration: 2.5s;
+}
+
+@keyframes goldBorderSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ========================================
+   GLASS
 ======================================== */
 
 .glass-panel {
@@ -215,7 +311,7 @@ img {
 }
 
 /* ========================================
-   RESPONSIVE DESIGN
+   RESPONSIVE
 ======================================== */
 
 @media (max-width: 767px) {
@@ -228,8 +324,9 @@ img {
   }
 
   .animated-border {
-    min-height: 50px;
-    padding: 14px 16px;
+    min-height: 52px;
+    padding: 15px 18px;
+    font-size: 14px;
   }
 }
 
@@ -252,8 +349,10 @@ img {
     transform: none !important;
   }
 
-  .animated-border::before,
-  .animated-border::after {
-    animation: none !important;
+  .process-card:hover,
+  .service-card:hover,
+  .benefit-card:hover,
+  .animated-border:hover {
+    transform: none;
   }
 }

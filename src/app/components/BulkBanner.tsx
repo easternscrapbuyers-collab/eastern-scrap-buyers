@@ -1,24 +1,25 @@
+
 import { BUSINESS } from "./site-data";
 
 export default function BulkBanner() {
   return (
-    <section className="relative isolate overflow-hidden bg-amber-500 px-5 py-14 text-[#101820]">
+    <section className="relative isolate overflow-hidden bg-amber-500 px-5 py-12 text-[#101820] sm:py-14">
       {/* Decorative Background */}
-      <div className="pointer-events-none absolute -right-20 -top-24 -z-10 h-72 w-72 rounded-full bg-white/15 blur-3xl" />
+      <div className="pointer-events-none absolute -right-20 -top-24 -z-10 h-72 w-72 rounded-full bg-white/20 blur-3xl" />
+      <div className="pointer-events-none absolute -bottom-28 -left-20 -z-10 h-64 w-64 rounded-full bg-amber-300/40 blur-3xl" />
 
-      <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-8 text-center md:flex-row md:text-left">
-
+      <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-7 text-center md:flex-row md:text-left">
         {/* Content */}
         <div className="max-w-3xl">
-          <p className="text-sm font-black uppercase tracking-[0.2em]">
+          <p className="text-xs font-black uppercase tracking-[0.2em] text-[#263541] sm:text-sm">
             Industrial & Commercial Scrap
           </p>
 
-          <h2 className="mt-3 text-3xl font-black leading-tight sm:text-4xl">
+          <h2 className="mt-3 text-2xl font-black leading-tight sm:text-4xl">
             We Buy Bulk Quantity Metal Scrap
           </h2>
 
-          <p className="mt-4 leading-7 text-[#263541]">
+          <p className="mt-3 text-sm leading-7 text-[#263541] sm:text-base">
             From commercial loads to large industrial scrap enquiries.
             Contact us with your estimated tonnage, material type and
             location for a quotation.
@@ -35,15 +36,16 @@ export default function BulkBanner() {
 
         {/* WhatsApp Button */}
         <a
-          href={`https://wa.me/${BUSINESS.whatsapp}`}
+          href={`https://wa.me/${BUSINESS.whatsapp}?text=${encodeURIComponent(
+            "Hello, I am interested in selling bulk metal scrap. Please contact me for a quotation."
+          )}`}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-green-600 px-7 py-4 font-black text-white shadow-xl transition duration-300 hover:-translate-y-1 hover:bg-green-700 hover:shadow-green-600/20 active:translate-y-0"
+          aria-label="Get a bulk scrap quotation on WhatsApp"
+          className="animated-border whatsapp-border w-full max-w-xs shrink-0 md:w-auto"
         >
-          Get Bulk Scrap Quote
-          <span aria-hidden="true">↗</span>
+          <span>Get Bulk Scrap Quote ↗</span>
         </a>
-
       </div>
     </section>
   );

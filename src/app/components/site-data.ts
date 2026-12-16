@@ -3,10 +3,7 @@ export const BUSINESS = {
   phone: "+966579036179",
   whatsapp: "966579036179",
   email: "easternscrapbuyers@gmail.com",
-  address: "C3P3+P9G, Al Athir, Dammam 32248, Saudi Arabia",
-  mapsUrl: "https://maps.app.goo.gl/isFaHLae4xyd6JDLA",
-  mapsEmbed:
-    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3572.5866506609705!2d50.0534375!3d26.436812500000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xaae305644e7d1451%3A0x9648cf717a30e5da!2sBest%20Scrap%20Buyer%20Dammam!5e0!3m2!1sen!2sbd!4v1797145205026!5m2!1sen!2sbd",
+  address: "Industrial Area, Dammam, Eastern Province, Saudi Arabia",
 };
 
 export const navigation = [
@@ -15,145 +12,135 @@ export const navigation = [
   { label: "Copper & Cables", href: "#services" },
   { label: "Aluminum", href: "#services" },
   { label: "Industrial Scrap", href: "#services" },
-  { label: "About Us", href: "#about" },
-  { label: "Service Areas", href: "#service-areas" },
-  { label: "Contact", href: "#contact" },
+  { label: "About Us", href: "/about" },
+  { label: "Contact", href: "/contact" },
 ];
 
+
 export const areas = [
-  "Dammam",
-  "1st Industrial Area",
-  "2nd Industrial Area",
-  "3rd Industrial Area",
-  "Al Jubail",
-  "Ras Al Khair",
-  "Al Khobar",
-  "Dhahran",
-  "Saudi Aramco",
-  "Al Hasa",
-  "Jafurah Project",
-  "Hafar Al Batin",
-  "Nairyah",
-  "Munifa",
-  "Al Khafji",
-  "Mina Port",
-  "Abqaiq",
-  "Half Moon Bay",
-  "Al Qatif",
-  "Safwa",
-  "Al Hofuf",
-  "Ras Tanura",
-  "Riyadh",
+  { en: "Dammam", ar: "الدمام" },
+  { en: "1st Industrial Area", ar: "المدينة الصناعية الأولى" },
+  { en: "2nd Industrial Area", ar: "المدينة الصناعية الثانية" },
+  { en: "3rd Industrial Area", ar: "المدينة الصناعية الثالثة" },
+  { en: "Al Jubail", ar: "الجبيل" },
+  { en: "Jubail Industrial City", ar: "مدينة الجبيل الصناعية" },
+  { en: "Ras Al Khair", ar: "رأس الخير" },
+  { en: "Al Khobar", ar: "الخبر" },
+  { en: "Dhahran", ar: "الظهران" },
+  { en: "Saudi Aramco", ar: "أرامكو السعودية" },
+  { en: "Al Hasa", ar: "الأحساء" },
+  { en: "Jafurah Project", ar: "مشروع الجافورة" },
+  { en: "Hafar Al Batin", ar: "حفر الباطن" },
+  { en: "Nairyah", ar: "النعيرية" },
+  { en: "Munifa", ar: "منيفة" },
+  { en: "Al Khafji", ar: "الخفجي" },
+  { en: "Mina Port", ar: "الميناء" },
+  { en: "Abqaiq", ar: "بقيق" },
+  { en: "Half Moon Bay", ar: "شاطئ نصف القمر" },
+  { en: "Al Qatif", ar: "القطيف" },
+  { en: "Safwa", ar: "صفوى" },
+  { en: "Al Hofuf", ar: "الهفوف" },
+  { en: "Ras Tanura", ar: "رأس تنورة" },
+  { en: "Riyadh", ar: "الرياض" },
 ];
+
 
 export const services = [
   {
     title: "Iron & Steel Scrap",
     ar: "سكراب الحديد والفولاذ",
-    icon: "🏗️",
     image:
-      "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=900&q=85",
+      "/services/iron-steel.jpeg",
     description:
-      "We buy structural steel, heavy iron, steel beams, plates, pipes and industrial metal scrap.",
+      "We buy bulk iron and steel scrap, including structural beams, heavy metal, steel plates, pipes, and construction materials.",
   },
   {
     title: "Battery Scrap",
     ar: "سكراب البطاريات",
-    icon: "🔋",
     image:
-      "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=900&q=85",
+      "/services/battery.jpeg",
     description:
-      "We purchase used automotive and industrial batteries, subject to safe handling arrangements.",
+      "We purchase used automotive and industrial batteries from factories, warehouses, workshops, and commercial facilities.",
   },
   {
     title: "Copper Scrap",
     ar: "سكراب النحاس",
-    icon: "🟠",
     image:
-      "https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=900&q=85",
+      "/services/copper.jpeg",
     description:
-      "Copper pipes, coils, sheets, bare copper and other copper materials.",
+      "We buy copper scrap, including copper pipes, wires, coils, sheets, cables, and other recyclable copper materials.",
   },
   {
     title: "Aluminum Scrap",
     ar: "سكراب الألمنيوم",
-    icon: "⚙️",
     image:
-      "https://images.unsplash.com/photo-1567789884554-0b844b597180?w=900&q=85",
+      "/services/aluminum.jpeg",
     description:
-      "Aluminum profiles, sheets, frames, sections and industrial aluminum scrap.",
+      "We purchase bulk aluminum scrap, including profiles, sheets, frames, sections, panels, and industrial aluminum waste.",
   },
   {
     title: "Cable Scrap",
     ar: "سكراب الكابلات",
-    icon: "🔌",
     image:
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&q=85",
+      "/services/cable.jpeg",
     description:
-      "Copper and aluminum cables, armored cables, insulated wires and industrial wiring.",
+      "We buy copper and aluminum cable scrap, including armored cables, electrical wires, insulated cables, and industrial wiring.",
   },
   {
     title: "Container Scrap",
     ar: "سكراب الحاويات",
-    icon: "📦",
     image:
-      "https://images.unsplash.com/photo-1494412519320-aa613dfb7738?w=900&q=85",
+      "/services/container.jpeg",
     description:
-      "Old containers, warehouse metal waste, surplus stock and commercial scrap.",
+      "We purchase unwanted shipping containers, metal containers, warehouse scrap, surplus materials, and commercial waste.",
   },
   {
     title: "Building Demolition Scrap",
     ar: "سكراب البناء والهدم",
-    icon: "🚧",
     image:
-      "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=900&q=85",
+      "/services/demolition.jpeg",
     description:
-      "Construction steel, metal waste, structural materials and demolition scrap.",
+      "We buy construction and demolition scrap, including steel structures, iron beams, metal sheets, and dismantled building materials.",
   },
   {
     title: "Wire Scrap",
     ar: "سكراب الأسلاك",
-    icon: "🧵",
     image:
-      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&q=85",
+      "/services/wire.jpeg",
     description:
-      "Copper wire, insulated electrical wire, industrial wiring and mixed wire scrap.",
+      "We purchase bulk copper wire, aluminum wire, insulated electrical wires, and various industrial wire scrap.",
   },
   {
     title: "E-Scrap & Panel Boards",
     ar: "النفايات الإلكترونية واللوحات الكهربائية",
-    icon: "🖥️",
     image:
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&q=85",
+      "/services/e-scrap.jpeg",
     description:
-      "Electronic waste, circuit boards, switchgear, control panels and electrical equipment.",
+      "We buy electronic scrap, circuit boards, electrical panels, switchgear, control boards, and obsolete electrical equipment.",
   },
   {
     title: "Iron Pipe Scrap",
     ar: "سكراب الأنابيب الحديدية",
-    icon: "🔩",
     image:
-      "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=900&q=85",
+      "/services/iron-pipe.jpeg",
     description:
-      "Used iron pipes, steel pipes, industrial pipelines and dismantled pipe scrap.",
+      "We purchase used iron and steel pipes, industrial pipelines, metal tubes, and dismantled piping materials in bulk.",
   },
   {
     title: "Industrial Machinery",
     ar: "المعدات الصناعية",
-    icon: "🏭",
     image:
-      "https://images.unsplash.com/photo-1567789884554-0b844b597180?w=900&q=85",
+      "/services/machinery.jpeg",
     description:
-      "Unwanted machinery, factory equipment, motors, compressors and industrial assets.",
+      "We buy unwanted industrial machinery, factory equipment, electric motors, compressors, and surplus production equipment.",
   },
   {
     title: "AC, Chiller & Transformer",
     ar: "المكيفات والمبردات والمحولات",
-    icon: "⚡",
     image:
-      "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=900&q=85",
+      "/services/ac-transformer.jpeg",
     description:
-      "Old AC units, chillers, damaged transformers and related electrical scrap.",
+      "We purchase old air conditioners, industrial chillers, damaged transformers, electrical units, and related equipment scrap.",
   },
 ];
 
@@ -186,7 +173,7 @@ export const processSteps = [
     title: "Connect With Us",
     ar: "تواصل معنا",
     text:
-      "Call or WhatsApp photos, scrap type, estimated quantity and location.",
+      "Call or WhatsApp us with scrap photos, material type, estimated quantity and site location.",
   },
   {
     number: "02",
@@ -211,35 +198,37 @@ export const processSteps = [
   },
 ];
 
+
 export const faqs = [
   {
-    q: "What areas do you cover for scrap pickup?",
-    ar: "ما هي المناطق التي تغطونها؟",
-    a:
-      "Our listed service areas include Dammam, the industrial areas, Al Jubail, Ras Al Khair, Al Khobar, Dhahran, Al Hasa, Al Qatif and other locations shown on this website. Contact us to confirm collection availability for your exact location.",
+    q: "Where do you provide scrap buying and pickup services?",
+    ar: "أين تقدمون خدمات شراء ونقل الخردة؟",
+    a: "Eastern Scrapbuyers serves Dammam, 1st, 2nd and 3rd Industrial Areas, Al Jubail, Jubail Industrial City, Ras Al Khair, Al Khobar, Dhahran, Al Hasa, Al Qatif, Ras Tanura and other locations across Saudi Arabia's Eastern Province. Contact us to confirm pickup availability at your location.",
   },
   {
-    q: "What types of scrap materials do you buy?",
-    ar: "ما أنواع السكراب التي تشترونها؟",
-    a:
-      "We buy iron, steel, copper, aluminum, brass, cables, batteries, machinery, AC and chiller units, transformers, construction scrap and selected industrial waste.",
+    q: "What types of metal and industrial scrap do you buy?",
+    ar: "ما أنواع الخردة المعدنية والصناعية التي تشترونها؟",
+    a: "We buy iron scrap, steel, copper, aluminum, brass, metal cables, batteries, transformers, AC units, chillers, industrial machinery, construction scrap and selected commercial and industrial waste.",
   },
   {
-    q: "Do you buy bulk and industrial quantities?",
-    ar: "هل تشترون الكميات الكبيرة؟",
-    a:
-      "Yes. We welcome bulk enquiries from companies, factories, contractors, warehouses and commercial facilities. Share your estimated tonnage and location.",
+    q: "Do you buy bulk scrap and large industrial quantities?",
+    ar: "هل تشترون الخردة بالكميات الكبيرة والصناعية؟",
+    a: "Yes. We purchase bulk scrap from factories, companies, warehouses, construction contractors and industrial facilities. Whether you have a small load or large quantities measured in tons, contact us with the material type, estimated weight and location.",
   },
   {
-    q: "How do you determine the scrap price?",
-    ar: "كيف يتم تحديد سعر السكراب؟",
-    a:
-      "Pricing depends on material category, grade, condition, quantity, sorting and current market conditions. A final quotation is discussed after evaluation.",
+    q: "How do you calculate metal scrap prices?",
+    ar: "كيف يتم تحديد أسعار الخردة المعدنية؟",
+    a: "Scrap prices depend on the material type, metal grade, quality, condition, quantity, sorting and current market rates. Contact Eastern Scrapbuyers with photos and estimated tonnage to discuss a quotation.",
   },
   {
-    q: "How can I request a quotation?",
-    ar: "كيف يمكنني طلب عرض سعر؟",
-    a:
-      "Use the enquiry form or WhatsApp us with your name, contact number, scrap photos, estimated quantity and pickup location.",
+    q: "Do you offer scrap collection and pickup?",
+    ar: "هل توفرون خدمة جمع ونقل الخردة؟",
+    a: "We arrange scrap collection and pickup based on material quantity, location and availability. Share your pickup location, scrap photos and estimated quantity through WhatsApp so we can discuss the collection arrangements.",
+  },
+  {
+    q: "How can I get a scrap quotation in Dammam?",
+    ar: "كيف يمكنني الحصول على عرض سعر للخردة في الدمام؟",
+    a: "Contact us through WhatsApp or our website enquiry form. Send your name, contact number, scrap material details, clear photos, estimated quantity and pickup location to request a quotation.",
   },
 ];
+
