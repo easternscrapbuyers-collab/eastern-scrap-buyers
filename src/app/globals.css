@@ -103,6 +103,7 @@ img {
     opacity: 0;
     transform: translateY(25px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -110,26 +111,34 @@ img {
 }
 
 /* ========================================
-   BUTTONS
+   ANIMATED BUTTONS
 ======================================== */
 
 .animated-border {
   --border-color: #f5a623;
+
   position: relative;
   isolation: isolate;
   z-index: 1;
+
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
+
   border: 1px solid var(--border-color);
   border-radius: 12px;
+
   padding: 16px 28px;
+
   font-size: 14px;
   font-weight: 900;
   letter-spacing: 0.3px;
   text-align: center;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .animated-border > span {
@@ -137,15 +146,21 @@ img {
   z-index: 2;
 }
 
+/* Animated border ripple */
+
 .animated-border::before,
 .animated-border::after {
   content: "";
+
   position: absolute;
   inset: -4px;
   z-index: 0;
+
   border: 1.5px solid var(--border-color);
   border-radius: inherit;
+
   pointer-events: none;
+
   animation: buttonRipple 2.5s ease-out infinite;
 }
 
@@ -158,52 +173,85 @@ img {
     transform: scale(1);
     opacity: 0.85;
   }
+
   to {
     transform: scale(1.13, 1.25);
     opacity: 0;
   }
 }
 
+/* WhatsApp Button */
+
 .whatsapp-border {
   --border-color: #22e875;
+
   background: linear-gradient(135deg, #16a34a, #15803d);
   color: #fff;
   border-color: #4ade80;
-  box-shadow: 0 0 12px #22c55e55, 0 0 25px #22c55e35;
+
+  box-shadow:
+    0 0 12px #22c55e55,
+    0 0 25px #22c55e35;
+
   animation: whatsappAttention 2.5s ease-in-out infinite;
 }
 
 .whatsapp-border:hover {
   transform: translateY(-4px) scale(1.03);
-  box-shadow: 0 0 18px #22c55e90, 0 0 40px #22c55e60;
+
+  box-shadow:
+    0 0 18px #22c55e90,
+    0 0 40px #22c55e60;
 }
 
 @keyframes whatsappAttention {
-  0%, 100% { filter: drop-shadow(0 0 2px #22c55e30); }
-  50% { filter: drop-shadow(0 0 9px #22c55e90); }
+  0%,
+  100% {
+    filter: drop-shadow(0 0 2px #22c55e30);
+  }
+
+  50% {
+    filter: drop-shadow(0 0 9px #22c55e90);
+  }
 }
+
+/* Call Button */
 
 .call-border {
   --border-color: #ffc34d;
+
   background: linear-gradient(135deg, #d98b13, #f5a623);
   color: #101820;
   border-color: #ffd477;
-  box-shadow: 0 0 12px #f5a62355, 0 0 25px #f5a62335;
+
+  box-shadow:
+    0 0 12px #f5a62355,
+    0 0 25px #f5a62335;
+
   animation: callAttention 2.5s ease-in-out infinite;
 }
 
 .call-border:hover {
   transform: translateY(-4px) scale(1.03);
-  box-shadow: 0 0 18px #f5a62390, 0 0 40px #f5a62360;
+
+  box-shadow:
+    0 0 18px #f5a62390,
+    0 0 40px #f5a62360;
 }
 
 @keyframes callAttention {
-  0%, 100% { filter: drop-shadow(0 0 2px #f5a62330); }
-  50% { filter: drop-shadow(0 0 9px #f5a62390); }
+  0%,
+  100% {
+    filter: drop-shadow(0 0 2px #f5a62330);
+  }
+
+  50% {
+    filter: drop-shadow(0 0 9px #f5a62390);
+  }
 }
 
 /* ========================================
-   REUSABLE ANIMATED GOLD CARD
+   ANIMATED GOLD CARDS
    Process / Services / Benefits
 ======================================== */
 
@@ -213,9 +261,13 @@ img {
   position: relative;
   isolation: isolate;
   overflow: hidden;
+
   padding: 1px;
   background: #263541;
-  transition: transform 350ms ease, box-shadow 350ms ease;
+
+  transition:
+    transform 350ms ease,
+    box-shadow 350ms ease;
 }
 
 .process-card {
@@ -230,13 +282,17 @@ img {
   border-radius: 16px;
 }
 
+/* Rotating gradient border */
+
 .process-card::before,
 .service-card::before,
 .benefit-card::before {
   content: "";
+
   position: absolute;
   inset: -100%;
   z-index: -1;
+
   background: conic-gradient(
     transparent 0deg,
     transparent 265deg,
@@ -245,15 +301,20 @@ img {
     #fff1a6 330deg,
     transparent 360deg
   );
+
   animation: goldBorderSpin 6s linear infinite;
 }
+
+/* Card inner content */
 
 .process-card-inner,
 .service-card-inner,
 .benefit-card-inner {
   position: relative;
   z-index: 1;
+
   height: 100%;
+
   background: linear-gradient(
     135deg,
     #263541 0%,
@@ -271,6 +332,7 @@ img {
 .service-card-inner {
   display: flex;
   flex-direction: column;
+
   overflow: hidden;
   border-radius: 16px;
 }
@@ -281,10 +343,13 @@ img {
   border-radius: 15px;
 }
 
+/* Hover effects */
+
 .process-card:hover,
 .service-card:hover,
 .benefit-card:hover {
   transform: translateY(-5px);
+
   box-shadow: 0 14px 35px #d977061f;
 }
 
@@ -301,7 +366,7 @@ img {
 }
 
 /* ========================================
-   GLASS
+   GLASS PANEL
 ======================================== */
 
 .glass-panel {
